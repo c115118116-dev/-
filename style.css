@@ -1,0 +1,68 @@
+.root-pane {
+    -fx-background-color: #f1f5f9;
+    -fx-font-family: "Microsoft JhengHei", "Segoe UI", sans-serif;
+}
+
+.card-panel {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 12, 0, 0, 3);
+}
+
+.title-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+}
+
+.progress-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #64748b;
+}
+
+.question-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+.hint-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #2563eb;
+}
+
+.feedback-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.error-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #dc2626;
+}
+
+.primary-button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-padding: 7px 14px;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.secondary-button {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #1e293b;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-padding: 7px 14px;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #cbd5e1;
+}
